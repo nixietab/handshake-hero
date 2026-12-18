@@ -1,0 +1,14 @@
+# Build outputs
+dist/
+build/
+build-web/
+handshake_hero
+handshake_linux
+handshake_windows*.exe
+*.AppImage
+
+raylib/
+raylibtemp/
+
+__pycache__/
+*.pyc
